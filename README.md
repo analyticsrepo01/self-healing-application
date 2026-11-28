@@ -45,3 +45,16 @@
 
 ### 6. The Final Takeaway — Three Golden Rules
 ![The Final Takeaway: Three Golden Rules](assets/images/visual_10_final_takeaway_rules.png)
+
+---
+
+## About the Author
+
+I’m **Saurabh**, and I build production agentic systems. This guide is based on real-world experience implementing memory in multi-user AI applications, including healthcare, finance, and e-commerce use cases.
+
+If you found this helpful, please:
+
+- ⭐ [Star the GitHub repository](https://github.com/analyticsrepo01/self-healing-application)
+- 💬 Share your memory implementation experiences
+
+Building something with agent memory? I’d love to hear about your use case and challenges!
