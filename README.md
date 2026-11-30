@@ -1,6 +1,6 @@
 # Why Self-Healing Apps Shouldn’t Guess in the Dark
 
-> **Part 2 of the Agentic Application Architecture Series:** A Principal Architect’s visual blueprint uniting **30-minute batched error & friction logs**, **headless OpenHands Docker sandboxes**, **Two-Patch ambiguity detection (+74% fix accuracy)**, **$0 container hibernation**, **calm 9:00 AM clarification cards**, and **Part 1’s 6-Layer Memory Flywheel** to ship both verified bug fixes and real product upgrades.
+> **Part 2 of the Agentic Application Architecture Series:** A practitioner’s visual guide uniting **30-minute batched error & friction logs**, **headless OpenHands Docker sandboxes**, **Two-Patch ambiguity detection (+74% fix accuracy)**, **$0 container hibernation**, **calm 9:00 AM clarification cards**, and **Part 1’s 6-Layer Memory Flywheel** to ship both verified bug fixes and real product upgrades.
 
 ![The Blind Auto-Fix Trap vs. The Thoughtful Night Shift](assets/images/visual_01_cover_night_shift.png)
 
@@ -9,7 +9,7 @@
 ## Read & Import the Full Illustrated Essay
 
 * **Live GitHub Pages Article:** [https://analyticsrepo01.github.io/self-healing-application/](https://analyticsrepo01.github.io/self-healing-application/)
-* **Standalone Medium-Ready HTML:** [`index.html`](index.html) *(16-minute Principal Architect deep dive, 10 high-resolution editorial diagrams & charts, comparative landscape tables, 00:03 AM → 09:12 AM minute-by-minute trace, failure modes & 90-day rollout)*
+* **Standalone Medium-Ready HTML:** [`index.html`](index.html) *(16-minute practitioner’s guide, 10 high-resolution editorial diagrams & charts, comparative landscape tables, 00:03 AM → 09:12 AM minute-by-minute trace, failure modes & 90-day rollout)*
 * **Companion Production Blueprints:** [`examples/reference_blueprints.md`](examples/reference_blueprints.md) *(PostgreSQL fingerprint dedup + Layer 4/5 bi-temporal SQL, OpenHands headless runner & checkpoint serialization, Two-Patch gate, Slack Block Kit digest webhook, and `.openhands/microagents/` playbooks)*
 * **Series Part 1 (The 6 Layers of Agentic Memory):** [https://analyticsrepo01.github.io/medium_memory_blog/](https://analyticsrepo01.github.io/medium_memory_blog/)
 

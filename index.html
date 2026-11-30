@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Why Self-Healing Apps Shouldn’t Guess in the Dark: Batch Coding Agents &amp; Clarification Loops</title>
-  <meta name="description" content="Raw production error logs tell an AI agent where code crashed, never what the product should have done. Here is a Principal Architect's blueprint uniting headless OpenHands batch sandboxes, Two-Patch ambiguity detection (+74% accuracy lift), $0 hibernation, and the 6-layer memory flywheel to ship verified bug fixes and real product upgrades." />
+  <meta name="description" content="Raw production error logs tell an AI agent where code crashed, never what the product should have done. Here is a practitioner's guide uniting headless OpenHands batch sandboxes, Two-Patch ambiguity detection (+74% accuracy lift), $0 hibernation, and the 6-layer memory flywheel to ship verified bug fixes and real product upgrades." />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Why Self-Healing Apps Shouldn’t Guess in the Dark: Teaching Night-Shift Coding Agents When to Fix — and When to Ask" />
   <meta property="og:description" content="Part 2 of the Agentic Application Architecture series: how windowed log batching, headless Docker reproduction sandboxes, 9 AM 1-click clarification cards, and Part 1's 6 memory layers turn noisy production logs into verified fixes and product upgrades." />
@@ -672,7 +672,7 @@
     <h2>Three Pieces Exist Separately Today — Almost Nobody Unites Them</h2>
 
     <p>
-      Before designing anything new, a Principal Architect surveys what already exists in production and in frontier research. Across the 2025–2026 ecosystem, three remarkable building blocks have matured in separate silos:
+      Before designing anything new, a practitioner surveys what already exists in production and in frontier research. Across the 2025–2026 ecosystem, three remarkable building blocks have matured in separate silos:
     </p>
 
     <figure class="wide-figure">
@@ -1084,7 +1084,7 @@ def evaluate_ambiguity(sandbox, failing_test, boundary_inputs):
     </figure>
 
     <div class="takeaway-box">
-      <h3>The Principal Architect’s Bottom Line — Three Golden Rules</h3>
+      <h3>A Practitioner’s Bottom Line — Three Golden Rules</h3>
       <ol>
         <li><strong>Never guess product rules from stack traces.</strong> Require a failing reproduction test first, then run the Two-Patch Test—whenever two valid fixes create different user behavior, pause and hand the team crisp A/B/C buttons at 9:00 AM.</li>
         <li><strong>Batch noisy logs and sleep at $0 compute cost.</strong> 30-minute fingerprint windows plus Layer 4 Case Diary checks cut 98.5% of sandbox waste, while OpenHands Event Stream hibernation lets containers shut down cleanly until a human clicks.</li>
