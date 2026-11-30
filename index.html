@@ -560,7 +560,7 @@
       <a href="https://analyticsrepo01.github.io/medium_memory_blog/">← Read Part 1: 6 Memory Layers</a>
       <a href="https://github.com/analyticsrepo01/self-healing-application/blob/main/examples/reference_blueprints.md">Reference Blueprints</a>
     </div>
-    <div>16 min read · 10 Animated Visual Walkthroughs &amp; Blueprints</div>
+    <div>16 min read · 11 Animated Visual Walkthroughs &amp; Blueprints</div>
   </div>
 
   <article>
@@ -1001,6 +1001,13 @@ def evaluate_ambiguity(sandbox, failing_test, boundary_inputs):
     <span class="section-badge badge-amber">End-to-End Walkthrough · Midnight to 9:12 AM</span>
     <h2>Tracing One Night Shift Minute-by-Minute (Two Real Signals, Zero Pager Noise)</h2>
 
+    <figure class="wide-figure">
+      <img src="assets/gifs/visual_11_night_shift_trace.gif" loading="lazy" alt="Animated 6-step minute-by-minute night-shift timeline from 12:03 AM Quiet Signals (187 promo errors and 180 .TSV warnings, zero 2 AM pages) -> 12:30 AM Batch and Sandbox (367 logs to 2 cases, failing test and Two-Patch check) -> 12:34 AM Sleep at $0 -> 09:00 AM Coffee Digest -> 09:07 AM 2 Clicks to Ship (Option B 15-Min Grace and + TSV Support, CI tests pass) -> 09:12 AM Merge PR #42 and PR #43 and update Rulebook forever." />
+      <figcaption>
+        <strong>Figure 10 — Minute-by-Minute Night-Shift Trace (12:03 AM → 9:12 AM):</strong> Watch two real overnight signals move cleanly from 367 raw logs to $0 hibernation, two morning coffee clicks, green CI pull requests, and permanent Rulebook updates—with zero 2 AM pager alerts.
+      </figcaption>
+    </figure>
+
     <p>
       To see how every component cooperates without race conditions, runaway bills, or 2 AM alerts, trace one real overnight window across our SaaS workspace app:
     </p>
@@ -1079,7 +1086,7 @@ def evaluate_ambiguity(sandbox, failing_test, boundary_inputs):
     <figure class="wide-figure">
       <img src="assets/gifs/visual_10_final_takeaway_rules.gif" loading="lazy" alt="Closing takeaway poster: Left column shows How the Night Shift Decides (1. Reproduce Safely in Sandbox -> 2. Pause and Ask on Vague Rules via 9 AM 1-Click Card -> 3. Human Reviews and Merges); Right column shows Three Golden Rules (Rule 1: Never Guess Product Rules, Rule 2: Batch Logs and Sleep at $0, Rule 3: Write Answers Back to Memory)." />
       <figcaption>
-        <strong>Figure 10 — The Night-Shift Decision Ladder &amp; Three Golden Rules:</strong> Great autonomous engineering agents aren’t the ones that guess fastest at 2 AM—they are the ones that prove every bug safely, pause cheaply when product intent is ambiguous, and remember every human decision forever.
+        <strong>Figure 11 — The Night-Shift Decision Ladder &amp; Three Golden Rules:</strong> Great autonomous engineering agents aren’t the ones that guess fastest at 2 AM—they are the ones that prove every bug safely, pause cheaply when product intent is ambiguous, and remember every human decision forever.
       </figcaption>
     </figure>
 

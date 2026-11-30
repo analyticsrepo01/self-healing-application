@@ -9,14 +9,14 @@
 ## Read & Import the Full Illustrated Essay
 
 * **Live GitHub Pages Article:** [https://analyticsrepo01.github.io/self-healing-application/](https://analyticsrepo01.github.io/self-healing-application/)
-* **Standalone Medium-Ready HTML:** [`index.html`](index.html) *(16-minute practitioner’s guide, 10 slow incremental animated GIF diagrams & charts, comparative landscape tables, 00:03 AM → 09:12 AM minute-by-minute trace, failure modes & 90-day rollout)*
+* **Standalone Medium-Ready HTML:** [`index.html`](index.html) *(16-minute practitioner’s guide, 11 slow incremental animated GIF diagrams & charts, comparative landscape tables, 00:03 AM → 09:12 AM minute-by-minute trace, failure modes & 90-day rollout)*
 * **Companion Production Blueprints:** [`examples/reference_blueprints.md`](examples/reference_blueprints.md) *(PostgreSQL fingerprint dedup + Layer 4/5 bi-temporal SQL, OpenHands headless runner & checkpoint serialization, Two-Patch gate, Slack Block Kit digest webhook, and `.openhands/microagents/` playbooks)*
 * **Series Part 1 (The 6 Layers of Agentic Memory):** [https://analyticsrepo01.github.io/medium_memory_blog/](https://analyticsrepo01.github.io/medium_memory_blog/)
 
 ### 1-Click Import to Medium (via GitHub Pages)
 1. Confirm GitHub Pages is active in **Settings → Pages** (`Deploy from a branch` → `main` or `gh-pages` → `/ (root)`).
 2. Open **[https://medium.com/p/import](https://medium.com/p/import)** and paste `https://analyticsrepo01.github.io/self-healing-application/`.
-3. Medium automatically imports the full illustrated essay, headings, governance tables, code blocks, and all **10 animated visual figures + captions**.
+3. Medium automatically imports the full illustrated essay, headings, governance tables, code blocks, and all **11 animated visual figures + captions**.
 
 ---
 
@@ -43,7 +43,10 @@
 
 ![Plugging Self-Healing Into Our 6 Memory Layers](assets/gifs/visual_09_six_memory_layers_flywheel.gif)
 
-### 6. The Final Takeaway — Three Golden Rules
+### 6. Minute-by-Minute Night-Shift Trace (12:03 AM → 9:12 AM)
+![Tracing One Night Shift Minute-by-Minute](assets/gifs/visual_11_night_shift_trace.gif)
+
+### 7. The Final Takeaway — Three Golden Rules
 ![The Final Takeaway: Three Golden Rules](assets/gifs/visual_10_final_takeaway_rules.gif)
 
 ---
